@@ -1,0 +1,4 @@
+deterministic_checks=5/5
+case=1 symptom=My desk fan stops after five minutes. | attempted=quoted("I cleaned the grille.") | question=Does this happen every time or intermittently?
+case=2 symptom=umbrella won't latch shut | attempted=noActionExtracted | question=<none>
+case=3 symptom=The desk lamp flickers only when the arm moves. | attempted=reviewRequired | question=<none>
